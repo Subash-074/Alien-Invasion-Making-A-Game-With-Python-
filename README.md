@@ -1,17 +1,28 @@
 Project Structure: 
 
 Alien-Invasion/
+
+
 │
 ├── alien_invasion.py      # Main game loop and overall game controller
+
 ├── settings.py            # All game configuration values
+
 ├── ship.py                # Player ship class
+
 ├── bullet.py              # Bullet behavior and rendering
+
 ├── alien.py               # Alien behavior and movement
+
 ├── game_stats.py          # Tracks score, level, ships left, game state
+
 ├── scoreboard.py          # Renders score, high score, level, ships
+
 ├── button.py              # Play button UI
 ├── ship.bmp               # Ship image
+
 ├── alien.bmp              # Alien image
+
 └── README.md              # Project documentation
 
 
